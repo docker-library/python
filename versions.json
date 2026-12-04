@@ -13,8 +13,8 @@
       "slim-trixie",
       "bookworm",
       "slim-bookworm",
-      "alpine3.24",
-      "alpine3.23"
+      "alpine3.25",
+      "alpine3.24"
     ],
     "version": "3.11.18"
   },
@@ -29,8 +29,8 @@
       "slim-trixie",
       "bookworm",
       "slim-bookworm",
-      "alpine3.24",
-      "alpine3.23"
+      "alpine3.25",
+      "alpine3.24"
     ],
     "version": "3.12.16"
   },
@@ -45,8 +45,8 @@
       "slim-trixie",
       "bookworm",
       "slim-bookworm",
-      "alpine3.24",
-      "alpine3.23"
+      "alpine3.25",
+      "alpine3.24"
     ],
     "version": "3.13.18"
   },
@@ -65,8 +65,8 @@
       "slim-trixie",
       "bookworm",
       "slim-bookworm",
+      "alpine3.25",
       "alpine3.24",
-      "alpine3.23",
       "windows/windowsservercore-ltsc2025",
       "windows/windowsservercore-ltsc2022"
     ],
@@ -87,8 +87,8 @@
       "slim-trixie",
       "bookworm",
       "slim-bookworm",
+      "alpine3.25",
       "alpine3.24",
-      "alpine3.23",
       "windows/windowsservercore-ltsc2025",
       "windows/windowsservercore-ltsc2022"
     ],
@@ -107,8 +107,8 @@
     "variants": [
       "trixie",
       "slim-trixie",
+      "alpine3.25",
       "alpine3.24",
-      "alpine3.23",
       "windows/windowsservercore-ltsc2025",
       "windows/windowsservercore-ltsc2022"
     ],
