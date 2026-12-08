@@ -11,10 +11,10 @@ SHELL ["powershell", "-Command", "$ErrorActionPreference = 'Stop'; $ProgressPref
 # https://github.com/docker-library/python/pull/557
 ENV PYTHONIOENCODING UTF-8
 
-ENV PYTHON_VERSION 3.15.2
-ENV PYTHON_SHA256 06e225a228191b0f4d1dcf6905fbb21bf9f6970d13a2ec63137ab9bee76f15aa
+ENV PYTHON_VERSION 3.15.3
+ENV PYTHON_SHA256 fe13ff24929b14629d05df373260205465162c847e940ecd00afe7a30b182403
 
-RUN $url = 'https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe'; \
+RUN $url = 'https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe'; \
 	Write-Host ('Downloading {0} ...' -f $url); \
 	[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; \
 	Invoke-WebRequest -Uri $url -OutFile 'python.exe'; \
