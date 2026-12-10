@@ -205,8 +205,8 @@ RUN set -eux; \
 		--enable-loadable-sqlite-extensions \
 {{
 	# https://github.com/docker-library/python/pull/980 (fixing PGO runs tests that fail, but shouldn't)
-	# https://github.com/python/cpython/issues/90548 (alpine failures; not likely to be fixed any time soon)
-	if is_alpine then "" else (
+	# https://github.com/python/cpython/issues/90548 (alpine failures; fixed in 3.14 and not backported, so 3.13 and older still fail PGO runs on musl, especially test_re's locale tests)
+	if is_alpine and IN(rcVersion; "3.11", "3.12", "3.13") then "" else (
 -}}
 		--enable-optimizations \
 {{ ) end -}}
