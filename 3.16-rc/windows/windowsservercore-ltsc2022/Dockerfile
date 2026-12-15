@@ -15,10 +15,10 @@ RUN $newPath = ('C:\Python;C:\Python\Scripts;{0}' -f $env:PATH); \
 	Write-Host 'Complete.'
 # doing this first to share cache across versions more aggressively
 
-ENV PYTHON_VERSION 3.16.0a2
-ENV PYTHON_SHA256 e604493562d97593a3456cc4c7e8483448176bf0d4e49d7d74d388dd433f28c7
+ENV PYTHON_VERSION 3.16.0a3
+ENV PYTHON_SHA256 e40b90123871789cb09c6aef6146a70245e5d6183bcce641605fadefa0b11371
 
-RUN $url = 'https://www.python.org/ftp/python/3.16.0/python-3.16.0a2-amd64.zip'; \
+RUN $url = 'https://www.python.org/ftp/python/3.16.0/python-3.16.0a3-amd64.zip'; \
 	Write-Host ('Downloading {0} ...' -f $url); \
 	[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; \
 	Invoke-WebRequest -Uri $url -OutFile 'python.zip'; \

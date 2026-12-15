@@ -97,11 +97,11 @@
   "3.16-rc": {
     "checksums": {
       "source": {
-        "sha256": "5fb6a0b8b7a70af2ee1386edcfb832e9636a5331b2bf0376a06cac33c43aa0d0"
+        "sha256": "304f84f98efadb6ee5766bae648d64dff1779e5358de892d8b8720155066a8c1"
       },
       "windows": {
-        "sha256": "e604493562d97593a3456cc4c7e8483448176bf0d4e49d7d74d388dd433f28c7",
-        "url": "https://www.python.org/ftp/python/3.16.0/python-3.16.0a2-amd64.zip"
+        "sha256": "e40b90123871789cb09c6aef6146a70245e5d6183bcce641605fadefa0b11371",
+        "url": "https://www.python.org/ftp/python/3.16.0/python-3.16.0a3-amd64.zip"
       }
     },
     "variants": [
@@ -112,6 +112,6 @@
       "windows/windowsservercore-ltsc2025",
       "windows/windowsservercore-ltsc2022"
     ],
-    "version": "3.16.0a2"
+    "version": "3.16.0a3"
   }
 }
