@@ -48,6 +48,7 @@ RUN set -eux; \
 	cd /usr/src/python; \
 	gnuArch="$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)"; \
 	./configure \
+		LDFLAGS_NODIST="-Wl,-z,now" \
 		--build="$gnuArch" \
 		--enable-loadable-sqlite-extensions \
 		--enable-optimizations \
